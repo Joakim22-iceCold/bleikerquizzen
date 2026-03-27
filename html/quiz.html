@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BleikerQuizzen - Quiz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/main.css" />
+    <script src="../js/main.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a class="navbar__brand" href="../index.html"><img src="../img/Bleikerquizzenlogo.png" alt="Bleikerquizzen logo"><span class="brand-text">BleikerQuizzen</span></a>
+            <ul class="navbar__links">
+                <li><a href="grafiskprofil.html">Grafisk profil</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="video.html">Videoinnslag</a></li>
+                <li><a href="#som">SoMe</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="quiz-main">
+        <section class="content-section">
+            <h1>BleikerQuizzen Quiz</h1>
+            <p>Velg svar i hver seksjon. Du får tilbakemelding med en gang.</p>
+            <div id="quiz-container" class="quiz-container">
+                <div id="question-box" class="question-box"></div>
+                <div id="answers" class="answers"></div>
+                <button id="next-btn" class="next-btn">Neste spørsmål</button>
+                <div id="feedback" class="feedback"></div>
+            </div>
+            <div id="result-box" class="result-box hidden"></div>
+            <div id="highscore-box" class="highscore-box hidden"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__logo"><img src="../img/Bleikerquizzenlogo.png" alt="Bleikerquizzen logo"></div>
+        <div>
+            <p>Laget av: <strong>Joakim Bøe-Sørbo</strong></p>
+            <p>Kontakt: <a href="mailto:kontakt@bleikerquizzen.no">kontakt@bleikerquizzen.no</a></p>
+        </div>
+    </footer>
+</body>
+</html>
